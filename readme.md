@@ -1,25 +1,29 @@
-
 # Sistema experto
 
-Práctica educativa de diagnóstico mediante reglas y encadenamiento
-hacia adelante. No sustituye una valoración médica.
+Proyecto educativo que simula un sistema de diagnóstico utilizando reglas y el método de encadenamiento hacia adelante. Su finalidad es mostrar cómo funciona un sistema experto. No reemplaza una evaluación médica profesional.
 
-## Ejecutar
+## Instrucciones de ejecución
 
+Instalar la librería necesaria:
+
+```bash
 pip install experta
+```
+
+Ejecutar el programa:
+
+```bash
 python main.py
+```
 
 ## Resultados esperados
 
-1. Gripe.
-2. Alergia.
-3. Gastroenteritis.
-4. Sin diagnóstico.
-5. Gripe: falta picazón para activar alergia.
+1. Diagnóstico de gripe.
+2. Diagnóstico de alergia.
+3. Diagnóstico de gastroenteritis.
+4. Caso sin diagnóstico.
+5. Gripe: no se cumple la condición de picazón necesaria para identificar una alergia.
 
-Las pruebas adicionales producen COVID-19, resfriado, bronquitis
-e infección urinaria.
+Las pruebas complementarias permiten obtener otros posibles diagnósticos, como COVID-19, resfriado común, bronquitis e infección urinaria.
 
-La prueba de conflicto genera dos diagnósticos: gripe y después
-alergia. El orden se establece con salience; un valor mayor tiene
-prioridad. Cambiar la posición de los métodos no cambia ese orden.
+En la prueba de conflicto se generan dos diagnósticos: primero gripe y posteriormente alergia. Este orden se controla mediante el parámetro `salience`, que determina la prioridad de ejecución de las reglas. Un valor más alto indica mayor prioridad. Modificar el orden en que se encuentran los métodos no altera esta prioridad.
